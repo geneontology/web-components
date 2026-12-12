@@ -1,0 +1,83 @@
+<html dir="ltr" lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="module" src="/build/web-components.esm.js"></script>
+    <script nomodule src="/build/web-components.js"></script>
+    <title>go-gocam-viewer: fixture models</title>
+    <!-- Same styling as styled.html -->
+    <style>
+      go-gocam-viewer {
+        --panel-border-width: 1px;
+        --panel-header-background: rgba(0, 0, 0, 0.03);
+        --panel-header-padding: 0.5rem 1rem;
+        --panel-header-font-weight: normal;
+        --button-background: #0d6efd;
+        --button-color: white;
+        --button-background-hover: #0b5ed7;
+        --legend-border-width: 1px 0 0 0;
+        --legend-padding: 0.5rem 1rem;
+        --process-label-background: #7a548d;
+        --process-label-color: white;
+        --process-label-padding: 0.5rem 1rem;
+        --process-label-border-width: 0;
+        --activity-border-color: #d1b6df;
+        --activity-border-width: 0 0 3px 0;
+        --activity-background-active: #af732a;
+        --activity-color-active: #eee;
+        --activity-color-link-hover: #eee;
+        --gene-product-color: #333;
+        --gene-product-padding: 0.5rem 1rem;
+        --gene-product-border-width: 0 0 1px 0;
+        --function-label-padding: 0.5rem 1rem;
+        --function-nodes-padding: 0px 1rem 0.5rem 1rem;
+        --node-border-width: 0 0 1px 0;
+        --graph-padding: 1rem;
+      }
+
+      go-gocam-viewer::part(gene-product) {
+        font-size: 1.125rem;
+        font-weight: bold;
+      }
+
+      go-gocam-viewer::part(legend-header) {
+        text-align: center;
+      }
+
+      go-gocam-viewer::part(gocam-title) {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!--
+      Renders a GO-CAM model from test/fixtures/gocam (served at /fixtures/gocam).
+      Usage: local.html?model=<path without .json>, e.g.
+        local.html?model=causal-relations/immediately-constitutively-upstream
+        local.html?model=local/my-exported-model   (local/ is git-ignored)
+    -->
+    <div style="max-width: 1200px; margin: 0 auto">
+      <p id="status"></p>
+      <go-gocam-viewer id="gocam-1" show-legend="true"></go-gocam-viewer>
+    </div>
+
+    <script type="module">
+      const name =
+        new URLSearchParams(location.search).get("model") ??
+        "causal-relations/immediately-constitutively-upstream";
+      const path = `/fixtures/gocam/${name}.json`;
+      const status = document.getElementById("status");
+      const viewer = document.getElementById("gocam-1");
+
+      const response = await fetch(path);
+      if (!response.ok) {
+        status.textContent = `Could not load ${path} (${response.status})`;
+      } else {
+        status.textContent = path;
+        await customElements.whenDefined("go-gocam-viewer");
+        await viewer.componentOnReady();
+        await viewer.setModelData(await response.json());
+      }
+    </script>
+  </body>
+</html>

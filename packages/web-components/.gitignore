@@ -15,3 +15,6 @@ log.txt
 .stencil/
 .sass-cache/
 .versions/
+
+# Locally exported GO-CAM models (see test/fixtures/gocam/README.md)
+test/fixtures/gocam/local/
