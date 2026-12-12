@@ -86,9 +86,9 @@ const edge = {
     id: "RO:0004046",
     label: "causally upstream of or within, negative effect",
   },
-  constitutivelyUpstreamOf: {
-    id: "RO:0012009",
-    label: "constitutively upstream of",
+  immediatelyConstitutivelyUpstreamOf: {
+    id: "RO:0019004",
+    label: "immediately constitutively upstream of",
   },
   contributesTo: {
     id: "RO:0002326",
@@ -466,7 +466,7 @@ export const noctuaFormConfig = {
 
   // This array is arrange for matrice decison tree for causal edge 0-8 index, don't rearrange
   causalEdges: [
-    Entity.createEntity(edge.constitutivelyUpstreamOf),
+    Entity.createEntity(edge.immediatelyConstitutivelyUpstreamOf),
     Entity.createEntity(edge.directlyNegativelyRegulates),
     Entity.createEntity(edge.directlyRegulates),
     Entity.createEntity(edge.directlyPositivelyRegulates),
@@ -497,7 +497,7 @@ export const noctuaFormConfig = {
     Entity.createEntity(edge.causallyUpstreamOf),
     Entity.createEntity(edge.causallyUpstreamOfNegativeEffect),
     Entity.createEntity(edge.causallyUpstreamOfPositiveEffect),
-    Entity.createEntity(edge.constitutivelyUpstreamOf),
+    Entity.createEntity(edge.immediatelyConstitutivelyUpstreamOf),
     Entity.createEntity(edge.directlyNegativelyRegulates),
     Entity.createEntity(edge.directlyPositivelyRegulates),
     Entity.createEntity(edge.directlyRegulates),

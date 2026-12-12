@@ -71,7 +71,7 @@
   },
   "decisionTree": {
     "activityRelationship:constitutivelyUpstream": {
-      "edge": "RO:0012009"
+      "edge": "RO:0019004"
     },
     "activityRelationship:providesInputFor": {
       "edge": "RO:0002413"
