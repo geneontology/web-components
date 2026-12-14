@@ -17,12 +17,12 @@ import {
   Activity,
   ActivityType,
   Cam,
-  noctuaFormConfig,
   NoctuaFormConfigService,
   NoctuaGraphService,
   Triple,
 } from "../../globals/@noctua.form";
 import { glyph } from "../../globals/relations";
+import { getComplexComponentLabels } from "./utils";
 
 cytoscape.use(dagre);
 
@@ -409,17 +409,9 @@ export class GocamViewer {
     const edges = activity.getEdges(activity.pccNode?.id);
 
     if (expandComplex && edges) {
-      const gps = edges
-        .filter(
-          (edge) =>
-            edge.predicate?.edge?.id === noctuaFormConfig.edge.hasPart.id,
-        )
-        .map((edge) => {
-          const geneShorthand = this.configService.getGeneShorthand(
-            edge.object.term?.label,
-          );
-          return geneShorthand;
-        });
+      const gps = getComplexComponentLabels(activity).map((label) =>
+        this.configService.getGeneShorthand(label),
+      );
 
       const truncatedGps = gps.slice(0, 3);
       let geneString = truncatedGps.join(", ");

@@ -277,6 +277,20 @@
     "synonyms": [""]
   },
   {
+    "id": "RO:0019005",
+    "label": "has active component",
+    "definition": "",
+    "comment": "",
+    "synonyms": [""]
+  },
+  {
+    "id": "RO:0019006",
+    "label": "has accessory component",
+    "definition": "",
+    "comment": "",
+    "synonyms": [""]
+  },
+  {
     "id": "BFO:0000066",
     "label": "occurs in",
     "definition": "b occurs_in c =def b is a process and c is a material entity or immaterial entity& there exists a spatiotemporal region r and b occupies_spatiotemporal_region r.& forall(t) if b exists_at t then c exists_at t & there exist spatial regions s and s\u2019 where & b spatially_projects_onto s at t& c is occupies_spatial_region s\u2019 at t& s is a proper_continuant_part_of s\u2019 at t",

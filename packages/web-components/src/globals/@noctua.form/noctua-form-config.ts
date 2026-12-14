@@ -54,6 +54,14 @@ const edge = {
     id: "BFO:0000051",
     label: "has part",
   },
+  hasActiveComponent: {
+    id: "RO:0019005",
+    label: "has active component",
+  },
+  hasAccessoryComponent: {
+    id: "RO:0019006",
+    label: "has accessory component",
+  },
   existenceOverlaps: {
     id: "RO:0002490",
     label: "existence overlaps",
