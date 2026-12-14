@@ -642,7 +642,7 @@
       "is_multivalued": true,
       "is_required": false,
       "context": "",
-      "predicate": "RO:0012009",
+      "predicate": "RO:0019004",
       "exclude_from_extensions": true
     },
     {

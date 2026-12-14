@@ -2943,11 +2943,6 @@
     "relevant": false
   },
   {
-    "id": "RO:0012009",
-    "label": "constitutively upstream of",
-    "relevant": false
-  },
-  {
     "id": "RO:0012010",
     "label": "removes input for",
     "relevant": false
@@ -3235,6 +3230,11 @@
   {
     "id": "RO:0019002",
     "label": "negatively regulates characteristic",
+    "relevant": false
+  },
+  {
+    "id": "RO:0019004",
+    "label": "immediately constitutively upstream of",
     "relevant": false
   },
   {

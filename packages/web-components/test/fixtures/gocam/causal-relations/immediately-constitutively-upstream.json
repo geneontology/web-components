@@ -1,0 +1,148 @@
+{
+  "id": "gomodel:0000000000000001",
+  "annotations": [
+    {
+      "key": "title",
+      "value": "gene1 immediately constitutively upstream of gene2"
+    }
+  ],
+  "individuals": [
+    {
+      "id": "gomodel:0000000000000001/mf1",
+      "type": [
+        {
+          "type": "class",
+          "id": "GO:0004672",
+          "label": "protein kinase activity"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "GO:0003674",
+          "label": "molecular_function"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000001/gp1",
+      "type": [
+        {
+          "type": "class",
+          "id": "UniProtKB:P00001",
+          "label": "gene1 Hsap"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "CHEBI:33695",
+          "label": "information biomacromolecule"
+        },
+        {
+          "type": "class",
+          "id": "CHEBI:24431",
+          "label": "chemical entity"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000001/mf2",
+      "type": [
+        {
+          "type": "class",
+          "id": "GO:0005515",
+          "label": "protein binding"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "GO:0003674",
+          "label": "molecular_function"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000001/gp2",
+      "type": [
+        {
+          "type": "class",
+          "id": "UniProtKB:P00002",
+          "label": "gene2 Hsap"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "CHEBI:33695",
+          "label": "information biomacromolecule"
+        },
+        {
+          "type": "class",
+          "id": "CHEBI:24431",
+          "label": "chemical entity"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000001/bp1",
+      "type": [
+        {
+          "type": "class",
+          "id": "GO:0007165",
+          "label": "signal transduction"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "GO:0008150",
+          "label": "biological_process"
+        }
+      ],
+      "annotations": []
+    }
+  ],
+  "facts": [
+    {
+      "subject": "gomodel:0000000000000001/mf1",
+      "property": "RO:0002333",
+      "property-label": "RO:0002333",
+      "object": "gomodel:0000000000000001/gp1",
+      "annotations": []
+    },
+    {
+      "subject": "gomodel:0000000000000001/mf2",
+      "property": "RO:0002333",
+      "property-label": "RO:0002333",
+      "object": "gomodel:0000000000000001/gp2",
+      "annotations": []
+    },
+    {
+      "subject": "gomodel:0000000000000001/mf1",
+      "property": "RO:0019004",
+      "property-label": "RO:0019004",
+      "object": "gomodel:0000000000000001/mf2",
+      "annotations": []
+    },
+    {
+      "subject": "gomodel:0000000000000001/mf1",
+      "property": "BFO:0000050",
+      "property-label": "BFO:0000050",
+      "object": "gomodel:0000000000000001/bp1",
+      "annotations": []
+    },
+    {
+      "subject": "gomodel:0000000000000001/mf2",
+      "property": "BFO:0000050",
+      "property-label": "BFO:0000050",
+      "object": "gomodel:0000000000000001/bp1",
+      "annotations": []
+    }
+  ]
+}

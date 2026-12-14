@@ -12,4 +12,17 @@ describe("go-gocam-viewer-legend", () => {
     );
     expect(root.shadowRoot?.querySelectorAll(".section").length).toBe(3);
   });
+
+  it("draws immediately constitutively upstream as a solid line", async () => {
+    const { root } = await render(<go-gocam-viewer-legend />);
+
+    const items = Array.from(root.shadowRoot?.querySelectorAll(".item") ?? []);
+    const item = items.find(
+      (el) => el.textContent === "immediately constitutively upstream",
+    );
+    expect(item).toBeDefined();
+    expect(item?.querySelector("line")?.getAttribute("stroke-dasharray")).toBe(
+      "none",
+    );
+  });
 });

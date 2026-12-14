@@ -522,9 +522,9 @@
     "synonyms": [""]
   },
   {
-    "id": "RO:0012009",
-    "label": "constitutively upstream of",
-    "definition": "p is constitutively upstream of q iff p is causally upstream of q, p is required for execution of q or a part of q, and the execution of p is approximately constant.",
+    "id": "RO:0019004",
+    "label": "immediately constitutively upstream of",
+    "definition": "",
     "comment": "",
     "synonyms": [""]
   },

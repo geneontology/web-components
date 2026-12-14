@@ -26,7 +26,12 @@ export const config: Config = {
     {
       type: "www",
       serviceWorker: null, // disable service workers
-      copy: [{ src: "**/*.html" }, { src: "*.css" }],
+      copy: [
+        { src: "**/*.html" },
+        { src: "*.css" },
+        // Test fixtures, served at /fixtures for the dev pages (e.g. gocam-viewer/local.html)
+        { src: "../test/fixtures", dest: "fixtures" },
+      ],
     },
   ],
   extras: {

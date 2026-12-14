@@ -17,7 +17,8 @@ const LEGEND_COLUMNS = {
     [Relations.HAS_OUTPUT]: "has output",
   },
   upstream: {
-    [Relations.CONSTITUTIVELY_UPSTREAM_OF]: "constitutively upstream",
+    [Relations.IMMEDIATELY_CONSTITUTIVELY_UPSTREAM_OF]:
+      "immediately constitutively upstream",
     [Relations.CAUSALLY_UPSTREAM_OF_POSITIVE_EFFECT]:
       "upstream positive effect",
     [Relations.CAUSALLY_UPSTREAM_OF_NEGATIVE_EFFECT]:
