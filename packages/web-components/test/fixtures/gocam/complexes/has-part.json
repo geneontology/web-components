@@ -1,0 +1,146 @@
+{
+  "id": "gomodel:0000000000000002",
+  "annotations": [
+    {
+      "key": "title",
+      "value": "Complex with has part components (e.g. Reactome models)"
+    }
+  ],
+  "individuals": [
+    {
+      "id": "gomodel:0000000000000002/mf1",
+      "type": [
+        {
+          "type": "class",
+          "id": "GO:0004298",
+          "label": "threonine-type endopeptidase activity"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "GO:0003674",
+          "label": "molecular_function"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000002/cpx1",
+      "type": [
+        {
+          "type": "class",
+          "id": "GO:0000502",
+          "label": "proteasome complex"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "GO:0032991",
+          "label": "protein-containing complex"
+        },
+        {
+          "type": "class",
+          "id": "GO:0005575",
+          "label": "cellular_component"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000002/bp1",
+      "type": [
+        {
+          "type": "class",
+          "id": "GO:0043161",
+          "label": "proteasome-mediated ubiquitin-dependent protein catabolic process"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "GO:0008150",
+          "label": "biological_process"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000002/gp1",
+      "type": [
+        {
+          "type": "class",
+          "id": "UniProtKB:P00001",
+          "label": "gene1 Hsap"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "CHEBI:33695",
+          "label": "information biomacromolecule"
+        },
+        {
+          "type": "class",
+          "id": "CHEBI:24431",
+          "label": "chemical entity"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "id": "gomodel:0000000000000002/gp2",
+      "type": [
+        {
+          "type": "class",
+          "id": "UniProtKB:P00002",
+          "label": "gene2 Hsap"
+        }
+      ],
+      "root-type": [
+        {
+          "type": "class",
+          "id": "CHEBI:33695",
+          "label": "information biomacromolecule"
+        },
+        {
+          "type": "class",
+          "id": "CHEBI:24431",
+          "label": "chemical entity"
+        }
+      ],
+      "annotations": []
+    }
+  ],
+  "facts": [
+    {
+      "subject": "gomodel:0000000000000002/mf1",
+      "property": "RO:0002333",
+      "property-label": "RO:0002333",
+      "object": "gomodel:0000000000000002/cpx1",
+      "annotations": []
+    },
+    {
+      "subject": "gomodel:0000000000000002/mf1",
+      "property": "BFO:0000050",
+      "property-label": "BFO:0000050",
+      "object": "gomodel:0000000000000002/bp1",
+      "annotations": []
+    },
+    {
+      "subject": "gomodel:0000000000000002/cpx1",
+      "property": "BFO:0000051",
+      "property-label": "BFO:0000051",
+      "object": "gomodel:0000000000000002/gp1",
+      "annotations": []
+    },
+    {
+      "subject": "gomodel:0000000000000002/cpx1",
+      "property": "BFO:0000051",
+      "property-label": "BFO:0000051",
+      "object": "gomodel:0000000000000002/gp2",
+      "annotations": []
+    }
+  ]
+}

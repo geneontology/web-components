@@ -978,6 +978,26 @@
       "exclude_from_extensions": true
     },
     {
+      "subject": "GO:0032991",
+      "root_subject": "",
+      "object": ["CHEBI:33695", "GO:0032991"],
+      "is_multivalued": true,
+      "is_required": false,
+      "context": "",
+      "predicate": "RO:0019005",
+      "exclude_from_extensions": true
+    },
+    {
+      "subject": "GO:0032991",
+      "root_subject": "",
+      "object": ["CHEBI:33695", "GO:0032991"],
+      "is_multivalued": true,
+      "is_required": false,
+      "context": "",
+      "predicate": "RO:0019006",
+      "exclude_from_extensions": true
+    },
+    {
       "subject": "CHEBI:24431",
       "root_subject": "",
       "object": ["GO:0003674"],
